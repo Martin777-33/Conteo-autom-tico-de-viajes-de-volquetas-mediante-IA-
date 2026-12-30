@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pt
+*.db
+capturas/
+dataset/
+pruebas/
+botones/
+*.xlsx
+.env
+config_frentes.json
