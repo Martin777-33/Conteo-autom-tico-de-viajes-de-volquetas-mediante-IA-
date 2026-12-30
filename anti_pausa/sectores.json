@@ -1,0 +1,66 @@
+{
+  "intervalo_s": 3,
+  "confianza": 0.65,
+  "pausa_si_usuario_activo_s": 3,
+  "sectores": [
+    {
+      "nombre": "EZVIZ en BlueStacks (cámaras de El Pincho)",
+      "ventana": "BlueStacks",
+      "botones": [
+        {
+          "imagen": "botones/ezviz_play.png",
+          "modo": "blanco",
+          "umbral_blanco": 215,
+          "confianza": 0.7
+        },
+        {
+          "imagen": "botones/ezviz_error_reproducir.png",
+          "modo": "blanco",
+          "umbral_blanco": 160,
+          "confianza": 0.6,
+          "reintentos_max": 40,
+          "espera_s": 4
+        },
+        {
+          "imagen": "botones/ezviz_error_desconectado.png",
+          "modo": "blanco",
+          "umbral_blanco": 140,
+          "confianza": 0.6,
+          "reintentos_max": 40,
+          "espera_s": 4
+        },
+        {
+          "imagen": "botones/ezviz_reposo.png",
+          "modo": "blanco",
+          "umbral_blanco": 160,
+          "confianza": 0.6
+        },
+        {
+          "imagen": "botones/ezviz_barra.png",
+          "modo": "blanco",
+          "umbral_blanco": 215,
+          "confianza": 0.7,
+          "clic_dy": -120,
+          "una_vez": true,
+          "espera_s": 4
+        }
+      ]
+    },
+    {
+      "nombre": "Tuya Shiramentza 2 y 3 (Edge)",
+      "ventana": "Smart Cam",
+      "botones": [
+        {
+          "imagen": "botones/tuya_retry.png",
+          "modo": "blanco",
+          "umbral_blanco": 200,
+          "confianza": 0.7,
+          "reintentos_max": 40,
+          "bloqueo_s": 120,
+          "espera_s": 8
+        }
+      ]
+    }
+  ],
+  "_nota_tuya": "botones/tuya_retry.png se recorto de tu captura (palabra Retry, 21x12 px). Si tu pantalla real tiene otro zoom/escala, recaptura con capturar_boton.py --nombre tuya_retry. Prueba primero con --seco --guardar-debug."
+}

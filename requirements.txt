@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+numpy
+pandas
+openpyxl
+requests
+mss
+pillow
+pyautogui
+pygetwindow
+lap

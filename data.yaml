@@ -1,0 +1,27 @@
+# Configuración de entrenamiento YOLO (Ultralytics).
+# Estructura esperada (la genera Roboflow / CVAT al exportar en formato YOLO):
+#
+#   dataset/
+#     images/train/*.jpg     labels/train/*.txt
+#     images/val/*.jpg       labels/val/*.txt
+#
+# IMPORTANTE: los nombres deben coincidir con config_frentes.json
+# (clases_volqueta_color y clases_excavadora).
+#
+# Una clase POR COLOR de volqueta: el modelo aprende la volqueta completa y
+# distingue su color aunque lleve carga amarilla o tenga la cuchara encima.
+# Como las cargadas siempre salen por el mismo camino, no hace falta una clase
+# "cargada/vacía": el sentido de cruce de la línea ya las separa.
+# Agrega o quita colores según tu flota (y en config_frentes.json).
+
+path: dataset          # ruta a la carpeta del conjunto de datos
+train: images/train
+val: images/val
+
+names:
+  0: volqueta_amarilla   # incluye las naranja
+  1: volqueta_gris
+  2: volqueta_roja
+  3: volqueta_blanca
+  4: excavadora
+  5: carga_material     # material (tierra/roca) ya dentro de la tolva de la volqueta

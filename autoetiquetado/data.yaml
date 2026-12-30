@@ -1,0 +1,5 @@
+path: .
+train: train/images
+val: train/images
+nc: 6
+names: ['carga_material', 'excavadora', 'volqueta_amarilla', 'volqueta_blanca', 'volqueta_gris', 'volqueta_roja']

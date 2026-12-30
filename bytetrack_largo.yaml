@@ -1,0 +1,10 @@
+# Tracker ByteTrack que "recuerda" más tiempo a una volqueta que se pierde de
+# vista (saltos de imagen, avisos de reposo). track_buffer: cuántos cuadros
+# PROCESADOS se conserva un id perdido (a 5 fps, 100 = 20 s).
+tracker_type: bytetrack
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.25
+track_buffer: 100
+match_thresh: 0.9
+fuse_score: True
